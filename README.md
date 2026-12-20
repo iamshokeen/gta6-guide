@@ -4,8 +4,8 @@ A fan-made, tick-off walkthrough for GTA VI: every chapter and story mission, a 
 
 Ticks are saved in your own browser (localStorage), so they stay on the device you use.
 
-Unofficial and not affiliated with or endorsed by Rockstar Games or Take-Two. All artwork here is original. No game artwork is included.
+Unofficial and not affiliated with or endorsed by Rockstar Games or Take-Two. All artwork here is original, except `map.jpg`, which the repository owner added from their own copy.
 
-The map image is not part of this repository. To show your own copy on the Map page, upload it as `map.png` at the top level of the repository.
+The Map page shows `map.jpg` from the top level of this repository, with the guide's numbered pins laid over it. `offline.html` is a single-file copy of the guide for use without internet.
 
 Fonts: Anton, Bebas Neue and Pacifico, used under the SIL Open Font License 1.1.
